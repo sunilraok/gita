@@ -287,7 +287,7 @@ gita/
 | Question | Decision |
 |---|---|
 | Audience | Students and everyday people — at home and at work. Each shloka has three "life lenses": 🎓 students, 🏠 home, 💼 work. |
-| Channel | A website first (static, no server; GitHub Pages ready). |
+| Channel | A website first (static, no server; served by Vercel). |
 | Languages | English and Kannada, switchable from the header. |
 | Shloka script | Readers choose Devanagari, English letters or Kannada letters in Settings, or with the buttons above each shloka. **Default follows the language:** English → English letters, Kannada → Kannada script. |
 | Illustrations | One concept diagram per shloka, drawn as vector graphics with labels in the reader's language (for example, circle of control for 2.47, the ladder of fall for 2.62–63, four speech filters for 17.15). |
@@ -297,7 +297,7 @@ gita/
 - `content/shlokas/*.yaml`: 21 bilingual entries (title, key message, meaning, three life lenses, story with source label, common misreading, daily practice, related verses).
 - `scripts/build.py`: merges the entries with the public-domain Sanskrit text, generates Kannada script from the Devanagari by code, and writes `site/data/shlokas.js`.
 - `site/`: the website (home with shloka of the day, theme filters, 21 shloka pages, about page, settings), plus `site/illustrations.js`, which draws the 21 illustrations.
-- `.github/workflows/pages.yml`: deploys `site/` to GitHub Pages on pushes to `main`.
+- `vercel.json`: Vercel serves `site/` as is, with no build step.
 
 ### Still to do
 - Review of the Kannada text by native Kannada readers and of meanings by a Sanskrit reader. The Kannada is a first draft.
