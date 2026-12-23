@@ -23,11 +23,7 @@ and the Kannada script is generated from the Devanagari.
 
 ## Publish
 
-`.github/workflows/pages.yml` deploys `site/` to GitHub Pages on every push to
-`main`. To turn it on, go to **Settings → Pages → Source** and choose **GitHub Actions**.
-
-### Vercel
-
+Vercel publishes the site at [gita-green.vercel.app](https://gita-green.vercel.app).
 `vercel.json` tells Vercel to serve the `site/` folder with no build step
 (the generated `site/data/shlokas.js` is committed). Import the repo in Vercel
 and keep the defaults; after editing content, run `python3 scripts/build.py`
